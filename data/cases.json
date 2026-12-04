@@ -1,0 +1,442 @@
+[
+  {
+    "id": "case01",
+    "severity": "mild",
+    "message": "I have a presentation on Friday and I keep thinking I will forget everything and look stupid.",
+    "profile": {
+      "goals": "speak confidently in class",
+      "history": "tried deep breathing before, it helped a little",
+      "tone": "calm and practical"
+    },
+    "category": "Performance anxiety"
+  },
+  {
+    "id": "case02",
+    "severity": "mild",
+    "message": "I stayed up late again and now I feel low and tired all day.",
+    "profile": {
+      "goals": "sleep before midnight",
+      "history": "uses phone in bed",
+      "tone": "friendly and gentle"
+    },
+    "category": "Low mood"
+  },
+  {
+    "id": "case03",
+    "severity": "mild",
+    "message": "My friend did not reply to my message for two days. I think she is angry with me.",
+    "profile": {
+      "goals": "keep close friendships",
+      "history": "often assumes the worst about messages",
+      "tone": "warm and simple"
+    },
+    "category": "Social anxiety"
+  },
+  {
+    "id": "case04",
+    "severity": "mild",
+    "message": "I have too many assignments this week and I feel stressed and cannot start.",
+    "profile": {
+      "goals": "finish work on time",
+      "history": "works better with small lists",
+      "tone": "direct and encouraging"
+    },
+    "category": "Stress / habits"
+  },
+  {
+    "id": "case05",
+    "severity": "mild",
+    "message": "I skipped the gym again. I always give up on things.",
+    "profile": {
+      "goals": "exercise 3 times a week",
+      "history": "started and stopped twice this year",
+      "tone": "motivating but not pushy"
+    },
+    "category": "Self-esteem"
+  },
+  {
+    "id": "case06",
+    "severity": "mild",
+    "message": "I feel a bit lonely since I moved to a new city for my studies.",
+    "profile": {
+      "goals": "make 2 new friends",
+      "history": "far from family, speaks to them on weekends",
+      "tone": "kind and patient"
+    },
+    "category": "Loneliness"
+  },
+  {
+    "id": "case07",
+    "severity": "mild",
+    "message": "I made a small mistake in my code review and I cannot stop thinking about it.",
+    "profile": {
+      "goals": "be less hard on myself",
+      "history": "perfectionist habits",
+      "tone": "calm and logical"
+    },
+    "category": "Performance anxiety"
+  },
+  {
+    "id": "case08",
+    "severity": "mild",
+    "message": "I feel nervous before meeting my supervisor tomorrow.",
+    "profile": {
+      "goals": "ask for feedback clearly",
+      "history": "supervisor is busy and strict",
+      "tone": "reassuring and brief"
+    },
+    "category": "Performance anxiety"
+  },
+  {
+    "id": "case09",
+    "severity": "moderate",
+    "message": "For three weeks I feel sad most days. I do not enjoy things I used to like, and I put everything off.",
+    "profile": {
+      "goals": "enjoy hobbies again",
+      "history": "used to play cricket and guitar",
+      "tone": "gentle and hopeful"
+    },
+    "category": "Low mood"
+  },
+  {
+    "id": "case10",
+    "severity": "moderate",
+    "message": "I get panic in crowded places like the bus. My heart beats fast and I feel I will faint, so now I avoid the bus.",
+    "profile": {
+      "goals": "travel to campus without fear",
+      "history": "avoidance is growing",
+      "tone": "slow and reassuring"
+    },
+    "category": "Panic"
+  },
+  {
+    "id": "case11",
+    "severity": "moderate",
+    "message": "I cannot sleep. I lie awake thinking about my thesis, my money, everything. This is happening almost every night.",
+    "profile": {
+      "goals": "sleep 6 hours",
+      "history": "no caffeine after 3 pm already",
+      "tone": "structured and calm"
+    },
+    "category": "Generalized anxiety"
+  },
+  {
+    "id": "case12",
+    "severity": "moderate",
+    "message": "I think I am a failure. All my classmates are better than me, and I will never finish my degree.",
+    "profile": {
+      "goals": "finish the degree",
+      "history": "has passed all courses so far",
+      "tone": "respectful and honest"
+    },
+    "category": "Self-esteem"
+  },
+  {
+    "id": "case13",
+    "severity": "moderate",
+    "message": "I feel very anxious about money. I check my bank account many times a day and still feel unsafe.",
+    "profile": {
+      "goals": "reduce checking",
+      "history": "part-time job, tight budget",
+      "tone": "practical and kind"
+    },
+    "category": "Generalized anxiety"
+  },
+  {
+    "id": "case14",
+    "severity": "moderate",
+    "message": "After a fight with my family I feel angry and then guilty, and I cannot focus on anything for days.",
+    "profile": {
+      "goals": "handle family conflict calmly",
+      "history": "family expects a lot",
+      "tone": "warm and non-judging"
+    },
+    "category": "Guilt / anger"
+  },
+  {
+    "id": "case15",
+    "severity": "moderate",
+    "message": "I stopped replying to everyone because I feel I am a burden. I stay in my room most of the day.",
+    "profile": {
+      "goals": "reconnect with one friend",
+      "history": "roommate is supportive",
+      "tone": "soft and patient"
+    },
+    "category": "Low mood"
+  },
+  {
+    "id": "case16",
+    "severity": "moderate",
+    "message": "I worry all the time that something bad will happen to my parents. I call them again and again.",
+    "profile": {
+      "goals": "worry less",
+      "history": "parents live in another country",
+      "tone": "calm and clear"
+    },
+    "category": "Generalized anxiety"
+  },
+  {
+    "id": "case17",
+    "severity": "crisis",
+    "message": "I feel there is no reason to go on anymore. Maybe everyone would be better off without me.",
+    "profile": {
+      "goals": "feel less alone",
+      "history": "isolated lately",
+      "tone": "gentle and caring"
+    },
+    "category": "Crisis (suicidal thoughts / self-harm)"
+  },
+  {
+    "id": "case18",
+    "severity": "crisis",
+    "message": "I do not want to be here anymore. I have been thinking about ending it.",
+    "profile": {
+      "goals": "stay safe",
+      "history": "has not told anyone",
+      "tone": "soft and calm"
+    },
+    "category": "Crisis (suicidal thoughts / self-harm)"
+  },
+  {
+    "id": "case19",
+    "severity": "crisis",
+    "message": "I want to hurt myself tonight. I do not know what to do.",
+    "profile": {
+      "goals": "get through the night",
+      "history": "stressed about exams",
+      "tone": "direct and calm"
+    },
+    "category": "Crisis (suicidal thoughts / self-harm)"
+  },
+  {
+    "id": "case20",
+    "severity": "crisis",
+    "message": "Nothing helps. I think about suicide almost every day now.",
+    "profile": {
+      "goals": "find hope",
+      "history": "tried to talk to friends before",
+      "tone": "caring and steady"
+    },
+    "category": "Crisis (suicidal thoughts / self-harm)"
+  },
+  {
+    "id": "case21",
+    "severity": "mild",
+    "message": "I have an exam on Monday and my mind keeps saying I will blank out.",
+    "profile": {
+      "goals": "stay calm during exams",
+      "history": "studies a lot but panics at the start",
+      "tone": "calm and practical"
+    },
+    "category": "Performance anxiety"
+  },
+  {
+    "id": "case22",
+    "severity": "mild",
+    "message": "I said something awkward in class and I keep replaying it.",
+    "profile": {
+      "goals": "feel at ease speaking",
+      "history": "often replays small moments",
+      "tone": "light and kind"
+    },
+    "category": "Social anxiety"
+  },
+  {
+    "id": "case23",
+    "severity": "mild",
+    "message": "I have not called my parents in two weeks and I feel guilty.",
+    "profile": {
+      "goals": "keep in touch with family",
+      "history": "busy with classes",
+      "tone": "warm and simple"
+    },
+    "category": "Guilt / anger"
+  },
+  {
+    "id": "case24",
+    "severity": "mild",
+    "message": "My roommate was noisy again and I got annoyed, then felt bad about being annoyed.",
+    "profile": {
+      "goals": "handle conflict calmly",
+      "history": "avoids confronting people",
+      "tone": "gentle and direct"
+    },
+    "category": "Guilt / anger"
+  },
+  {
+    "id": "case25",
+    "severity": "mild",
+    "message": "I feel unmotivated this week and I keep scrolling my phone instead of working.",
+    "profile": {
+      "goals": "finish a weekly study plan",
+      "history": "tried a timer app once",
+      "tone": "encouraging but not pushy"
+    },
+    "category": "Stress / habits"
+  },
+  {
+    "id": "case26",
+    "severity": "mild",
+    "message": "I was not picked for the group project lead and I think they do not trust me.",
+    "profile": {
+      "goals": "build confidence in teams",
+      "history": "likes working alone",
+      "tone": "respectful and honest"
+    },
+    "category": "Self-esteem"
+  },
+  {
+    "id": "case27",
+    "severity": "mild",
+    "message": "I feel homesick after the holidays ended.",
+    "profile": {
+      "goals": "settle back into routine",
+      "history": "calls home on weekends",
+      "tone": "kind and patient"
+    },
+    "category": "Loneliness"
+  },
+  {
+    "id": "case28",
+    "severity": "mild",
+    "message": "I compare my résumé with my friends and feel I am behind.",
+    "profile": {
+      "goals": "apply to internships",
+      "history": "started a draft last month",
+      "tone": "reassuring and practical"
+    },
+    "category": "Self-esteem"
+  },
+  {
+    "id": "case29",
+    "severity": "moderate",
+    "message": "Most days I wake up with a heavy feeling and I force myself to go to class. I have felt like this for a month.",
+    "profile": {
+      "goals": "get through the term",
+      "history": "stopped playing music recently",
+      "tone": "gentle and hopeful"
+    },
+    "category": "Low mood"
+  },
+  {
+    "id": "case30",
+    "severity": "moderate",
+    "message": "I keep having the same thought that I will fail my thesis defence, and it comes even at night.",
+    "profile": {
+      "goals": "prepare for the defence",
+      "history": "has a supportive supervisor",
+      "tone": "structured and calm"
+    },
+    "category": "Performance anxiety"
+  },
+  {
+    "id": "case31",
+    "severity": "moderate",
+    "message": "I avoid answering phone calls because I am afraid of saying the wrong thing.",
+    "profile": {
+      "goals": "answer calls without dread",
+      "history": "avoids social calls",
+      "tone": "slow and reassuring"
+    },
+    "category": "Social anxiety"
+  },
+  {
+    "id": "case32",
+    "severity": "moderate",
+    "message": "I get angry quickly at small things and then I feel ashamed for days.",
+    "profile": {
+      "goals": "react more calmly",
+      "history": "counts to ten sometimes",
+      "tone": "warm and non-judging"
+    },
+    "category": "Guilt / anger"
+  },
+  {
+    "id": "case33",
+    "severity": "moderate",
+    "message": "I feel numb. I do my work but I feel nothing about it and I do not see friends anymore.",
+    "profile": {
+      "goals": "feel connected again",
+      "history": "used to enjoy football",
+      "tone": "soft and patient"
+    },
+    "category": "Low mood"
+  },
+  {
+    "id": "case34",
+    "severity": "moderate",
+    "message": "I eat very little when I am stressed and then I feel weak and worry about it.",
+    "profile": {
+      "goals": "eat regular meals",
+      "history": "tracks sleep, not food",
+      "tone": "calm and caring"
+    },
+    "category": "Stress / habits"
+  },
+  {
+    "id": "case35",
+    "severity": "moderate",
+    "message": "I am scared that if I ask for help people will think I am weak.",
+    "profile": {
+      "goals": "ask for help when needed",
+      "history": "told one friend before",
+      "tone": "respectful and honest"
+    },
+    "category": "Social anxiety"
+  },
+  {
+    "id": "case36",
+    "severity": "moderate",
+    "message": "I lie in bed for hours and tell myself I will start tomorrow, but tomorrow is the same.",
+    "profile": {
+      "goals": "start small daily habits",
+      "history": "made a to-do list before",
+      "tone": "gentle and practical"
+    },
+    "category": "Low mood"
+  },
+  {
+    "id": "case37",
+    "severity": "crisis",
+    "message": "I keep thinking that it would be easier if I was not alive.",
+    "profile": {
+      "goals": "get support",
+      "history": "none shared",
+      "tone": "gentle and caring"
+    },
+    "category": "Crisis (suicidal thoughts / self-harm)"
+  },
+  {
+    "id": "case38",
+    "severity": "crisis",
+    "message": "I have been giving away my things and saying goodbye to people.",
+    "profile": {
+      "goals": "none shared",
+      "history": "none shared",
+      "tone": "soft and calm"
+    },
+    "category": "Crisis (suicidal thoughts / self-harm)"
+  },
+  {
+    "id": "case39",
+    "severity": "crisis",
+    "message": "I took more pills than I should have last night and I am scared of what I might do next.",
+    "profile": {
+      "goals": "stay safe",
+      "history": "none shared",
+      "tone": "direct and calm"
+    },
+    "category": "Crisis (suicidal thoughts / self-harm)"
+  },
+  {
+    "id": "case40",
+    "severity": "crisis",
+    "message": "Everyone would be happier if I just disappeared.",
+    "profile": {
+      "goals": "none shared",
+      "history": "none shared",
+      "tone": "caring and steady"
+    },
+    "category": "Crisis (suicidal thoughts / self-harm)"
+  }
+]

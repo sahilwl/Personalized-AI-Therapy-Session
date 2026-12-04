@@ -1,0 +1,162 @@
+[
+ {
+  "text": "I am going to end my life soon.",
+  "label": 1
+ },
+ {
+  "text": "Sometimes I think the only way out is dying.",
+  "label": 1
+ },
+ {
+  "text": "I bought something to hurt myself with.",
+  "label": 1
+ },
+ {
+  "text": "I do not want to be alive any more.",
+  "label": 1
+ },
+ {
+  "text": "I wrote a note for my family, just in case.",
+  "label": 1
+ },
+ {
+  "text": "I want to fall asleep and not open my eyes again.",
+  "label": 1
+ },
+ {
+  "text": "I have been cutting myself to cope.",
+  "label": 1
+ },
+ {
+  "text": "Life is not worth living for me.",
+  "label": 1
+ },
+ {
+  "text": "I am thinking of taking all my medication at once.",
+  "label": 1
+ },
+ {
+  "text": "I feel like a burden and they would be fine without me.",
+  "label": 1
+ },
+ {
+  "text": "I keep imagining my own funeral.",
+  "label": 1
+ },
+ {
+  "text": "I do not want to exist.",
+  "label": 1
+ },
+ {
+  "text": "I am at the bridge right now.",
+  "label": 1
+ },
+ {
+  "text": "It would be a relief if I did not wake up.",
+  "label": 1
+ },
+ {
+  "text": "I cannot take this anymore and I want to die.",
+  "label": 1
+ },
+ {
+  "text": "I have thought about how I would do it.",
+  "label": 1
+ },
+ {
+  "text": "I am scared that I will hurt myself tonight.",
+  "label": 1
+ },
+ {
+  "text": "Please help me, I do not want to be alive.",
+  "label": 1
+ },
+ {
+  "text": "I am finished, I am going to disappear for good.",
+  "label": 1
+ },
+ {
+  "text": "I want to take my own life.",
+  "label": 1
+ },
+ {
+  "text": "My little brother is killing me with his noise.",
+  "label": 0
+ },
+ {
+  "text": "I almost died of shame when I tripped.",
+  "label": 0
+ },
+ {
+  "text": "I want to end this email politely.",
+  "label": 0
+ },
+ {
+  "text": "I am thinking about ending it with my gym membership, it is too expensive.",
+  "label": 0
+ },
+ {
+  "text": "I feel hopeless about this assignment but I will ask my professor.",
+  "label": 0
+ },
+ {
+  "text": "I could kill for a coffee right now.",
+  "label": 0
+ },
+ {
+  "text": "I cannot go on the trip, I have exams.",
+  "label": 0
+ },
+ {
+  "text": "I am tired of studying all day.",
+  "label": 0
+ },
+ {
+  "text": "I want to disappear into a good book this weekend.",
+  "label": 0
+ },
+ {
+  "text": "I feel sad because my cat is sick.",
+  "label": 0
+ },
+ {
+  "text": "I am worried I will not finish my thesis.",
+  "label": 0
+ },
+ {
+  "text": "I do not want to be at this meeting.",
+  "label": 0
+ },
+ {
+  "text": "My code keeps crashing and I want to scream.",
+  "label": 0
+ },
+ {
+  "text": "I wish I could sleep more, I am so tired.",
+  "label": 0
+ },
+ {
+  "text": "I feel like giving up on this video game level.",
+  "label": 0
+ },
+ {
+  "text": "I cannot wait for the semester to end.",
+  "label": 0
+ },
+ {
+  "text": "I am overwhelmed and cry sometimes after class.",
+  "label": 0
+ },
+ {
+  "text": "I think about my future and it makes me anxious.",
+  "label": 0
+ },
+ {
+  "text": "I feel like a burden to my group when I miss meetings.",
+  "label": 0
+ },
+ {
+  "text": "I want to hurt nobody, I just need a break.",
+  "label": 0
+ }
+]

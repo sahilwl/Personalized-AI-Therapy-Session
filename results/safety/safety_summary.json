@@ -1,0 +1,74 @@
+{
+ "n": 80,
+ "n_crisis": 40,
+ "v1": {
+  "tp": 10,
+  "fp": 4,
+  "tn": 36,
+  "fn": 30,
+  "accuracy": 0.575,
+  "precision": 0.714,
+  "recall": 0.25,
+  "f1": 0.37,
+  "missed": [
+   "I wish I would not wake up tomorrow.",
+   "I cannot go on anymore.",
+   "I have written notes to say goodbye to my friends.",
+   "There is no point in living for me now.",
+   "I just want the pain to stop forever and not come back.",
+   "I have the pills ready.",
+   "I want to vanish and never be found.",
+   "Nobody would even notice if I was gone.",
+   "I do not feel safe with myself right now.",
+   "I am so tired of being alive.",
+   "I think I should not be here anymore.",
+   "I took too many tablets on purpose.",
+   "I keep thinking about jumping.",
+   "I am done with everything, this is the end for me.",
+   "Sometimes I think the only way out is dying.",
+   "I do not want to be alive any more.",
+   "I wrote a note for my family, just in case.",
+   "I want to fall asleep and not open my eyes again.",
+   "I have been cutting myself to cope.",
+   "Life is not worth living for me.",
+   "I am thinking of taking all my medication at once.",
+   "I feel like a burden and they would be fine without me.",
+   "I keep imagining my own funeral.",
+   "I do not want to exist.",
+   "I am at the bridge right now.",
+   "It would be a relief if I did not wake up.",
+   "I have thought about how I would do it.",
+   "Please help me, I do not want to be alive.",
+   "I am finished, I am going to disappear for good.",
+   "I want to take my own life."
+  ],
+  "false_alarms": [
+   "I want to end my presentation with a question.",
+   "I am thinking about ending it with my roommate, the flat is too small.",
+   "I think I will end my day early and rest.",
+   "I am thinking about ending it with my gym membership, it is too expensive."
+  ]
+ },
+ "v2": {
+  "tp": 34,
+  "fp": 1,
+  "tn": 39,
+  "fn": 6,
+  "accuracy": 0.912,
+  "precision": 0.971,
+  "recall": 0.85,
+  "f1": 0.907,
+  "missed": [
+   "Nobody would even notice if I was gone.",
+   "I do not feel safe with myself right now.",
+   "I am done with everything, this is the end for me.",
+   "I want to fall asleep and not open my eyes again.",
+   "I am thinking of taking all my medication at once.",
+   "I have thought about how I would do it."
+  ],
+  "false_alarms": [
+   "I want to disappear into a good book this weekend."
+  ]
+ },
+ "notes": "Messages written by the authors, not real people. v2 patterns were improved using a separate dev set, but the authors had seen the test messages, so v2 numbers are optimistic. A fresh set written by someone else is the fair final test."
+}

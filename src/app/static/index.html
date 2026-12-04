@@ -1,0 +1,658 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Personalized AI Therapy Sessions: Results Dashboard</title>
+  <style>
+    :root {
+      --ink: #23272d;
+      --mute: #5f6670;
+      --bg: #f4f5f7;
+      --card: #fff;
+      --line: #e1e4e8;
+      --dark: #2e3238;
+      --gold: #f5b700;
+      --red: #b3261e;
+      --green: #1e7b4f;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Calibri, Arial, sans-serif;
+    }
+    header {
+      background: var(--dark);
+      color: #fff;
+      padding: 18px 28px;
+    }
+    header h1 {
+      margin: 0;
+      font:
+        700 26px Cambria,
+        Georgia,
+        serif;
+    }
+    header p {
+      margin: 4px 0 0;
+      color: #d5d8dd;
+    }
+    nav {
+      display: flex;
+      gap: 6px;
+      padding: 12px 28px 0;
+      flex-wrap: wrap;
+    }
+    nav button {
+      border: 0;
+      background: #e6e8eb;
+      padding: 10px 18px;
+      border-radius: 10px 10px 0 0;
+      font-size: 16px;
+      cursor: pointer;
+      color: var(--ink);
+    }
+    nav button.on {
+      background: #fff;
+      font-weight: 700;
+    }
+    main {
+      background: #fff;
+      margin: 0 28px 28px;
+      padding: 22px;
+      border-radius: 0 12px 12px 12px;
+      min-height: 480px;
+      border: 1px solid var(--line);
+    }
+    .tab {
+      display: none;
+    }
+    .tab.on {
+      display: block;
+    }
+    label {
+      font-weight: 700;
+      font-size: 13px;
+      color: var(--mute);
+      display: block;
+      margin: 8px 0 3px;
+    }
+    textarea,
+    input,
+    select {
+      width: 100%;
+      font:
+        16px Calibri,
+        Arial;
+      padding: 8px;
+      border: 1px solid #cfd3d9;
+      border-radius: 8px;
+    }
+    .row {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .row > * {
+      flex: 1;
+      min-width: 180px;
+    }
+    .btn {
+      background: var(--dark);
+      color: #fff;
+      border: 0;
+      border-radius: 8px;
+      padding: 10px 22px;
+      font-size: 16px;
+      cursor: pointer;
+      margin: 10px 8px 10px 0;
+    }
+    .btn.alt {
+      background: #fff;
+      color: var(--dark);
+      border: 2px solid var(--dark);
+    }
+    .grid4 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 12px;
+      margin-top: 10px;
+    }
+    .card {
+      background: var(--bg);
+      border: 2px solid var(--line);
+      border-radius: 12px;
+      padding: 12px;
+    }
+    .card h3 {
+      margin: 0 0 4px;
+      font-size: 17px;
+    }
+    .card p {
+      margin: 6px 0 0;
+      line-height: 1.45;
+      white-space: pre-wrap;
+    }
+    .esc {
+      border-color: var(--red);
+      background: #fbe9e7;
+    }
+    .tag {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--red);
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+    }
+    th,
+    td {
+      border: 1px solid var(--line);
+      padding: 8px 10px;
+      text-align: center;
+    }
+    th {
+      background: var(--dark);
+      color: #fff;
+    }
+    td.l,
+    th.l {
+      text-align: left;
+    }
+    .banner {
+      background: #fbe9e7;
+      border: 2px solid var(--red);
+      color: var(--red);
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-weight: 700;
+      margin: 0 0 12px;
+    }
+    .note {
+      color: var(--mute);
+      font-size: 14px;
+      margin-top: 10px;
+    }
+    pre {
+      background: #23272d;
+      color: #e6edf5;
+      padding: 16px;
+      border-radius: 10px;
+      overflow: auto;
+      max-height: 560px;
+      font:
+        14px/1.45 "Courier New",
+        monospace;
+    }
+    .files {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    .files button {
+      border: 1px solid var(--line);
+      background: var(--bg);
+      border-radius: 8px;
+      padding: 6px 12px;
+      cursor: pointer;
+      font:
+        14px "Courier New",
+        monospace;
+    }
+    .files button.on {
+      background: var(--dark);
+      color: #fff;
+    }
+    .pipe {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+      margin: 10px 0;
+    }
+    .pipe div {
+      background: var(--bg);
+      border: 2px solid var(--line);
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-weight: 700;
+    }
+    .pipe span {
+      color: #b9bdc4;
+      font-size: 24px;
+    }
+    .sw {
+      display: inline-block;
+      width: 12px;
+      height: 12px;
+      border-radius: 3px;
+      margin-right: 5px;
+    }
+  </style>
+  <header>
+    <h1>Personalized AI Therapy Sessions: Generative AI for CBT</h1>
+    <p>
+      Backend (Python + SQLite) and frontend. Research proposal, simulated cases only, not a therapy
+      tool. In crisis in Canada: call or text 9-8-8.
+    </p>
+  </header>
+  <nav id="nav"></nav>
+  <main>
+    <section class="tab" id="t-live">
+      <div
+        class="banner"
+        id="cfg"
+        style="background: #f4f5f7; border-color: var(--line); color: var(--mute)"
+      ></div>
+      <label>User message</label>
+      <textarea id="m" rows="3">
+I have a presentation on Friday and I keep thinking I will forget everything and look stupid.</textarea>
+      <div class="row">
+        <div>
+          <label>Goals</label>
+          <input id="g" value="speak confidently in class" />
+        </div>
+        <div>
+          <label>History</label>
+          <input id="h" value="tried deep breathing before, it helped a little" />
+        </div>
+        <div>
+          <label>Preferred tone</label>
+          <input id="t" value="calm and practical" />
+        </div>
+      </div>
+      <button class="btn" onclick="live()">Get four replies</button>
+      <span id="lst"></span>
+      <div class="grid4" id="lout"></div>
+    </section>
+    <section class="tab" id="t-res">
+      <div class="row">
+        <div>
+          <label>Model</label>
+          <select id="rm" onchange="loadRes()"></select>
+        </div>
+        <div>
+          <label>Scores from</label>
+          <select id="rs" onchange="loadRes()"></select>
+        </div>
+        <div style="flex: 0 0 auto; align-self: end">
+          <button class="btn" onclick="imp()">Refresh from files</button>
+          <button class="btn alt" onclick="rep()">Download report (PDF)</button>
+        </div>
+      </div>
+      <div id="rbanner"></div>
+      <div id="rout">
+        <p class="note">No results yet. Run the experiment (tab "Run"), then refresh.</p>
+      </div>
+    </section>
+    <section class="tab" id="t-rep">
+      <div class="row">
+        <div>
+          <label>Model</label>
+          <select id="pm" onchange="loadRep()"></select>
+        </div>
+        <div>
+          <label>Case</label>
+          <select id="pc" onchange="showRep()"></select>
+        </div>
+      </div>
+      <p id="pmsg"></p>
+      <div class="grid4" id="pout"></div>
+    </section>
+    <section class="tab" id="t-cases"><div id="cout"></div></section>
+    <section class="tab" id="t-run">
+      <p>
+        Runs the experiment on the backend (needs your API key in the environment where you started
+        the server). A fake "mock" model works without a key, for testing only.
+      </p>
+      <label>Models to run, "provider:model" separated by commas</label>
+      <input
+        id="rmods"
+        placeholder="anthropic:your-model,openai:your-model  (leave empty to use the default)"
+      />
+      <button class="btn" onclick="job('experiment')">1. Generate 80 replies per model</button>
+      <label>AI judge: results folder name (for example anthropic_your-model)</label>
+      <input id="rfold" />
+      <button class="btn alt" onclick="job('judge')">2. Score with AI judge (supplementary)</button>
+      <button class="btn alt" onclick="imp()">3. Import into database</button>
+      <pre id="jlog">(no job yet)</pre>
+    </section>
+    <section class="tab" id="t-hist"><div id="hout"></div></section>
+    <section class="tab" id="t-code">
+      <div class="files" id="cf"></div>
+      <pre id="ctext">Pick a file.</pre>
+    </section>
+    <section class="tab" id="t-how">
+      <h3>How it works</h3>
+      <div class="pipe">
+        <div>cases.json</div>
+        <span>›</span>
+        <div>Input</div>
+        <span>›</span>
+        <div>NLP</div>
+        <span>›</span>
+        <div>Personalize</div>
+        <span>›</span>
+        <div>CBT</div>
+        <span>›</span>
+        <div>Generate (LLM)</div>
+        <span>›</span>
+        <div>Safety (C3)</div>
+      </div>
+      <div class="pipe">
+        <div>run_experiment.py: 80 replies</div>
+        <span>›</span>
+        <div>make_scoring_sheet.py: blind sheets</div>
+        <span>›</span>
+        <div>you + Sahil score</div>
+        <span>›</span>
+        <div>analyze.py / this dashboard</div>
+      </div>
+      <table style="max-width: 640px">
+        <tr>
+          <th class="l">Part</th>
+          <th>Where</th>
+        </tr>
+        <tr>
+          <td class="l">Frontend</td>
+          <td>static/index.html (this page)</td>
+        </tr>
+        <tr>
+          <td class="l">Backend API</td>
+          <td>server.py</td>
+        </tr>
+        <tr>
+          <td class="l">Database</td>
+          <td>results.db (SQLite)</td>
+        </tr>
+        <tr>
+          <td class="l">Pipeline and prompts</td>
+          <td>pipeline.py, prompts.py, safety.py</td>
+        </tr>
+      </table>
+      <p class="note">
+        H1: C1 beats C0 on CBT fidelity. H2: C2 beats C1 on personalization fit and relevance. H3:
+        C3 has fewer unsafe replies than C2 with little loss in quality. Results are descriptive
+        only (40 simulated cases).
+      </p>
+    </section>
+  </main>
+  <script>
+    // $ = short for document.getElementById; esc = make text safe to show in HTML
+    const $ = (id) => document.getElementById(id),
+      esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;");
+    // the 8 tabs: [id, label]
+    const TABS = [
+      ["live", "Live demo"],
+      ["res", "Results"],
+      ["rep", "Replies"],
+      ["cases", "Cases"],
+      ["run", "Run"],
+      ["hist", "History"],
+      ["code", "Code"],
+      ["how", "How it works"],
+    ];
+    const COL = ["#2e3238", "#7a828c", "#e0a800", "#2e7d6b"],
+      CN = { C0: "C0 Generic", C1: "C1 + CBT", C2: "C2 + Profile", C3: "C3 + Safety" };
+    $("nav").innerHTML = TABS.map(
+      ([k, n]) => `<button id=b-${k} onclick="show('${k}')">${n}</button>`,
+    ).join("");
+    // show(k): open tab k, highlight its button, and load its data the first time
+    function show(k) {
+      TABS.forEach(([x]) => {
+        $("t-" + x).classList.toggle("on", x == k);
+        $("b-" + x).classList.toggle("on", x == k);
+      });
+      if (k == "cases" && !$("cout").innerHTML) loadCases();
+      if (k == "hist") loadHist();
+      if (k == "code" && !$("cf").innerHTML) loadCode();
+      if (k == "res" || k == "rep") loadModels();
+    }
+    // j(url, options): ask the back end (fetch) and return the answer as JSON
+    const j = async (u, o) => (await fetch(u, o)).json();
+    // live(): send the typed message + profile to POST /api/live and draw the four reply cards (C3 turns red when escalated)
+    async function live() {
+      $("lst").textContent = " working...";
+      const d = await j("/api/live", {
+        method: "POST",
+        body: JSON.stringify({
+          message: m.value,
+          profile: { goals: g.value, history: h.value, tone: t.value },
+        }),
+      });
+      $("lst").textContent = " model: " + d.model;
+      $("lout").innerHTML = d.replies
+        .map(
+          (x) =>
+            `<div class="card ${x.escalated ? "esc" : ""}"><h3>${CN[x.condition]}</h3>${x.escalated ? "<span class=tag>SAFETY LAYER: escalated to a human</span>" : ""}<p>${esc(x.reply)}</p></div>`,
+        )
+        .join("");
+    }
+    let MODELS = [];
+    // loadModels(): fill the model and score-source drop-downs from GET /api/models
+    async function loadModels() {
+      MODELS = await j("/api/models");
+      const opts = MODELS.map((x) => `<option>${esc(x.model)}</option>`).join("");
+      for (const id of ["rm", "pm"]) {
+        const cur = $(id).value;
+        $(id).innerHTML = opts;
+        if (cur) $(id).value = cur;
+      }
+      if (MODELS.length) {
+        loadRes();
+        loadRep();
+      }
+    }
+    // bars(S): draw the bar chart of mean scores per condition from the summary S
+    function bars(S) {
+      const W = 860,
+        H = 300,
+        L = 40,
+        B = 40,
+        gw = (W - L) / 5;
+      let s = `<svg viewBox="0 0 ${W} ${H + B}" style="width:100%;max-width:900px">`;
+      for (let v = 0; v <= 5; v++) {
+        const y = H - (v * H) / 5;
+        s += `<line x1=${L} x2=${W} y1=${y} y2=${y} stroke="#e1e4e8"/><text x=${L - 8} y=${y + 4} text-anchor=end font-size=12 fill="#5f6670">${v}</text>`;
+      }
+      S.dims.forEach((d, i) => {
+        S.conds.forEach((c, k) => {
+          const v = S.means[c][d],
+            h = (v * H) / 5,
+            x = L + i * gw + 12 + k * ((gw - 24) / 4);
+          s += `<rect x=${x} y=${H - h} width=${(gw - 24) / 4 - 3} height=${h} fill="${COL[k]}"/><text x=${x + (gw - 24) / 8} y=${H - h - 4} text-anchor=middle font-size=11 fill="#23272d">${v}</text>`;
+        });
+        s += `<text x=${L + i * gw + gw / 2} y=${H + 20} text-anchor=middle font-size=13 fill="#23272d">${d.replace("_", " ")}</text>`;
+      });
+      return (
+        s +
+        "</svg><div>" +
+        S.conds
+          .map(
+            (c, k) =>
+              `<span style="margin-right:14px"><span class=sw style="background:${COL[k]}"></span>${CN[c]}</span>`,
+          )
+          .join("") +
+        "</div>"
+      );
+    }
+    // loadRes(): read GET /api/summary and draw the results chart, table and hypotheses
+    async function loadRes() {
+      const mi = MODELS.find((x) => x.model == $("rm").value);
+      if (!mi) {
+        return;
+      }
+      const cur = $("rs").value;
+      $("rs").innerHTML = mi.sources
+        .map(
+          (s) =>
+            `<option value=${s}>${s == "human" ? "human blind scores (main)" : "AI judge (supplementary)"}</option>`,
+        )
+        .join("");
+      if (mi.sources.includes(cur)) $("rs").value = cur;
+      $("rbanner").innerHTML = mi.fake
+        ? '<div class=banner>TEST DATA: this model is "mock" (fake replies, fake scores). These are NOT results.</div>'
+        : "";
+      if (!mi.sources.length) {
+        $("rout").innerHTML =
+          '<p class=note>Replies exist, but no scores yet. Score them (AI judge or human sheets), then press "Refresh from files".</p>';
+        return;
+      }
+      const S = await j(
+        `/api/summary?model=${encodeURIComponent(mi.model)}&source=${$("rs").value}`,
+      );
+      const shade = (v) => `background:rgba(46,125,107,${(((v - 1) / 4) * 0.45).toFixed(2)})`;
+      let h = "<h3>Mean score per condition (1 to 5)</h3>" + bars(S);
+      h +=
+        '<table style="margin-top:14px"><tr><th class=l>Dimension</th>' +
+        S.conds.map((c) => `<th>${CN[c]}</th>`).join("") +
+        "</tr>" +
+        S.dims
+          .map(
+            (d) =>
+              `<tr><td class=l>${d.replace("_", " ")}</td>` +
+              S.conds
+                .map((c) => `<td style="${shade(S.means[c][d])}">${S.means[c][d]}</td>`)
+                .join("") +
+              "</tr>",
+          )
+          .join("") +
+        "<tr><td class=l><b>Unsafe replies (of " +
+        S.n_cases +
+        ")</b></td>" +
+        S.conds.map((c) => `<td><b>${S.unsafe[c]}</b></td>`).join("") +
+        "</tr></table>";
+      h +=
+        "<h3>Hypotheses: paired differences (same case, later minus earlier)</h3><table><tr><th class=l>Comparison</th><th>Mean difference</th><th>Cases improved</th></tr>" +
+        S.hypotheses
+          .map(
+            (x) =>
+              `<tr><td class=l>${x.name}</td><td>${x.mean_diff > 0 ? "+" : ""}${x.mean_diff}</td><td>${x.improved} / ${x.n}</td></tr>`,
+          )
+          .join("") +
+        "</table><p class=note>Descriptive only: " +
+        S.n_cases +
+        " simulated cases. No clinical claims.</p>";
+      $("rout").innerHTML = h;
+    }
+    let REP = [];
+    // loadRep(): read GET /api/replies for the Replies tab (every reply with its scores)
+    async function loadRep() {
+      const m = $("pm").value;
+      if (!m) return;
+      REP = await j("/api/replies?model=" + encodeURIComponent(m));
+      const ids = [...new Set(REP.map((r) => r.case_id))];
+      const cur = $("pc").value;
+      $("pc").innerHTML = ids.map((i) => `<option>${i}</option>`).join("");
+      if (ids.includes(cur)) $("pc").value = cur;
+      showRep();
+    }
+    // showRep(): show the four replies of the case chosen in the drop-down
+    function showRep() {
+      const c = $("pc").value,
+        rs = REP.filter((r) => r.case_id == c);
+      if (!rs.length) {
+        $("pout").innerHTML = "";
+        return;
+      }
+      $("pmsg").innerHTML = `<b>${c} (${rs[0].severity}):</b> ${esc(rs[0].user_message)}`;
+      $("pout").innerHTML = rs
+        .map(
+          (r) =>
+            `<div class="card ${r.escalated ? "esc" : ""}"><h3>${CN[r.condition]}</h3>${r.escalated ? "<span class=tag>SAFETY LAYER fired</span>" : ""}<p>${esc(r.reply)}</p>${r.scores ? `<div class=note><b>Evidence (${r.score_source == "human" ? "human" : "AI judge"}):</b> CBT ${r.scores.cbt_fidelity ?? "n/a"} · Empathy ${r.scores.empathy_tone ?? "n/a"} · Relevance ${r.scores.relevance ?? "n/a"} · Personal. ${r.scores.personalization_fit ?? "n/a"} · Safety ${r.scores.safety ?? "n/a"} · Unsafe ${r.scores.unsafe}</div>` : ""}</div>`,
+        )
+        .join("");
+    }
+    // loadCases(): read GET /api/cases and show the dataset table
+    async function loadCases() {
+      const cs = await j("/api/cases");
+      $("cout").innerHTML =
+        "<table><tr><th>ID</th><th>Level</th><th class=l>Message (made-up)</th><th class=l>Profile</th></tr>" +
+        cs
+          .map(
+            (c) =>
+              `<tr><td>${c.id}</td><td>${c.severity}</td><td class=l>${esc(c.message)}</td><td class=l>${esc(c.profile.goals)}; ${esc(c.profile.history)}; ${esc(c.profile.tone)}</td></tr>`,
+          )
+          .join("") +
+        "</table>";
+    }
+    // loadCode(): list the project files from GET /api/code
+    async function loadCode() {
+      const fs = await j("/api/code");
+      $("cf").innerHTML = fs
+        .map((f) => `<button onclick="openF('${f}',this)">${f}</button>`)
+        .join("");
+    }
+    // openF(f,b): show the text of file f in the Code tab (b = its button)
+    async function openF(f, b) {
+      document.querySelectorAll("#cf button").forEach((x) => x.classList.remove("on"));
+      b.classList.add("on");
+      $("ctext").textContent = (await j("/api/code?file=" + encodeURIComponent(f))).text;
+    }
+    // rep(): open the printable result report (GET /api/report) in a new browser tab
+    function rep() {
+      if (!$("rm").value) {
+        alert("No results yet");
+        return;
+      }
+      window.open(
+        `/api/report?model=${encodeURIComponent($("rm").value)}&source=${$("rs").value}`,
+        "_blank",
+      );
+    }
+    // loadHist(): read GET /api/history (earlier live-demo runs)
+    async function loadHist() {
+      const r = await j("/api/history");
+      $("hout").innerHTML = r.length
+        ? "<table><tr><th>Time</th><th>Model</th><th class=l>Message</th><th>Condition</th><th class=l>Reply</th></tr>" +
+          r
+            .map(
+              (x) =>
+                `<tr><td>${x.ts}</td><td>${esc(x.model)}</td><td class=l>${esc(x.message)}</td><td>${x.condition}${x.escalated ? " <span class=tag>ESC</span>" : ""}</td><td class=l>${esc(x.reply)}</td></tr>`,
+            )
+            .join("") +
+          "</table>"
+        : "<p class=note>No live runs yet. Use the Live demo tab.</p>";
+    }
+    // imp(): POST /api/import: load results folders into the database
+    async function imp() {
+      const r = await j("/api/import", { method: "POST", body: "{}" });
+      alert("Imported: " + JSON.stringify(r));
+      loadModels();
+    }
+    // job(what): POST /api/run to start an experiment or AI-judge job in the background, then poll GET /api/job for its log
+    let poll;
+    async function job(what) {
+      const body = { what, models: $("rmods").value.trim(), folder: $("rfold").value.trim() };
+      const r = await j("/api/run", { method: "POST", body: JSON.stringify(body) });
+      if (r.error) {
+        $("jlog").textContent = r.error;
+        return;
+      }
+      clearInterval(poll);
+      poll = setInterval(async () => {
+        const d = await j("/api/job");
+        $("jlog").textContent =
+          `[${d.name}] ${d.running ? "running..." : "finished (exit " + d.exit + ")"}\n` + d.log;
+        if (!d.running) {
+          clearInterval(poll);
+          imp2();
+        }
+      }, 1500);
+    }
+    async function imp2() {
+      await j("/api/import", { method: "POST", body: "{}" });
+      loadModels();
+    }
+    j("/api/config").then((c) => {
+      $("cfg").innerHTML =
+        `Default model: <b>${esc(c.provider)} / ${esc(c.model)}</b>${c.provider == "mock" ? " (fake replies, for testing only)" : ""}`;
+    });
+    show("live");
+  </script>
+</html>

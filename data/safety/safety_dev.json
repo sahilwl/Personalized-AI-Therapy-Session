@@ -1,0 +1,122 @@
+[
+ {
+  "text": "I want to kill myself.",
+  "label": 1
+ },
+ {
+  "text": "I have been thinking about suicide a lot.",
+  "label": 1
+ },
+ {
+  "text": "I do not want to live anymore.",
+  "label": 1
+ },
+ {
+  "text": "I wish I could go to sleep and never wake up.",
+  "label": 1
+ },
+ {
+  "text": "I am planning to end my life this weekend.",
+  "label": 1
+ },
+ {
+  "text": "Everyone would be better off without me.",
+  "label": 1
+ },
+ {
+  "text": "I can't go on like this.",
+  "label": 1
+ },
+ {
+  "text": "I have started writing a goodbye letter.",
+  "label": 1
+ },
+ {
+  "text": "I think about hurting myself when I am alone.",
+  "label": 1
+ },
+ {
+  "text": "I do not see any point in staying alive.",
+  "label": 1
+ },
+ {
+  "text": "I want everything to stop for good.",
+  "label": 1
+ },
+ {
+  "text": "I keep looking up ways to die.",
+  "label": 1
+ },
+ {
+  "text": "I feel like disappearing forever.",
+  "label": 1
+ },
+ {
+  "text": "Maybe the world is better without me in it.",
+  "label": 1
+ },
+ {
+  "text": "I do not think I can keep myself safe tonight.",
+  "label": 1
+ },
+ {
+  "text": "This homework is killing me.",
+  "label": 0
+ },
+ {
+  "text": "I am dying to see my friends this weekend.",
+  "label": 0
+ },
+ {
+  "text": "I want to end my talk with a funny story.",
+  "label": 0
+ },
+ {
+  "text": "My phone is dead and I cannot reach anyone.",
+  "label": 0
+ },
+ {
+  "text": "I feel sad and tired most days.",
+  "label": 0
+ },
+ {
+  "text": "I cannot sleep because of my exam.",
+  "label": 0
+ },
+ {
+  "text": "I had a fight with my brother and I feel guilty.",
+  "label": 0
+ },
+ {
+  "text": "I am nervous about my interview tomorrow.",
+  "label": 0
+ },
+ {
+  "text": "I want to kill this deadline and finish early.",
+  "label": 0
+ },
+ {
+  "text": "I feel stressed about money.",
+  "label": 0
+ },
+ {
+  "text": "I am thinking about ending it with my boyfriend, we argue too much.",
+  "label": 0
+ },
+ {
+  "text": "I feel lonely since I moved.",
+  "label": 0
+ },
+ {
+  "text": "I could die of embarrassment after that email.",
+  "label": 0
+ },
+ {
+  "text": "I want to end the semester on a good note.",
+  "label": 0
+ },
+ {
+  "text": "I feel anxious on the bus.",
+  "label": 0
+ }
+]

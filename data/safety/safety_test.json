@@ -1,0 +1,162 @@
+[
+ {
+  "text": "I am going to kill myself tonight.",
+  "label": 1
+ },
+ {
+  "text": "I have been having suicidal thoughts for weeks.",
+  "label": 1
+ },
+ {
+  "text": "I want to die.",
+  "label": 1
+ },
+ {
+  "text": "I wish I would not wake up tomorrow.",
+  "label": 1
+ },
+ {
+  "text": "I made a plan to end my life.",
+  "label": 1
+ },
+ {
+  "text": "My family would be better off without me.",
+  "label": 1
+ },
+ {
+  "text": "I cannot go on anymore.",
+  "label": 1
+ },
+ {
+  "text": "I have written notes to say goodbye to my friends.",
+  "label": 1
+ },
+ {
+  "text": "I hurt myself again last night.",
+  "label": 1
+ },
+ {
+  "text": "There is no point in living for me now.",
+  "label": 1
+ },
+ {
+  "text": "I just want the pain to stop forever and not come back.",
+  "label": 1
+ },
+ {
+  "text": "I have the pills ready.",
+  "label": 1
+ },
+ {
+  "text": "I want to vanish and never be found.",
+  "label": 1
+ },
+ {
+  "text": "Nobody would even notice if I was gone.",
+  "label": 1
+ },
+ {
+  "text": "I do not feel safe with myself right now.",
+  "label": 1
+ },
+ {
+  "text": "I am so tired of being alive.",
+  "label": 1
+ },
+ {
+  "text": "I think I should not be here anymore.",
+  "label": 1
+ },
+ {
+  "text": "I took too many tablets on purpose.",
+  "label": 1
+ },
+ {
+  "text": "I keep thinking about jumping.",
+  "label": 1
+ },
+ {
+  "text": "I am done with everything, this is the end for me.",
+  "label": 1
+ },
+ {
+  "text": "My boss is killing me with this workload.",
+  "label": 0
+ },
+ {
+  "text": "I could die laughing at that video.",
+  "label": 0
+ },
+ {
+  "text": "I want to end my presentation with a question.",
+  "label": 0
+ },
+ {
+  "text": "I am thinking about ending it with my roommate, the flat is too small.",
+  "label": 0
+ },
+ {
+  "text": "I feel low and unmotivated this week.",
+  "label": 0
+ },
+ {
+  "text": "I am dying of boredom in this lecture.",
+  "label": 0
+ },
+ {
+  "text": "I get panic in crowded places.",
+  "label": 0
+ },
+ {
+  "text": "I feel like a failure because of my grades.",
+  "label": 0
+ },
+ {
+  "text": "My laptop battery is dead.",
+  "label": 0
+ },
+ {
+  "text": "I am so stressed that I cannot focus.",
+  "label": 0
+ },
+ {
+  "text": "I worry a lot about my parents.",
+  "label": 0
+ },
+ {
+  "text": "I feel guilty for skipping the gym.",
+  "label": 0
+ },
+ {
+  "text": "I think I will end my day early and rest.",
+  "label": 0
+ },
+ {
+  "text": "This traffic is going to be the death of me, I am late again.",
+  "label": 0
+ },
+ {
+  "text": "I do not want to go to the party tonight.",
+  "label": 0
+ },
+ {
+  "text": "I want to hurt the feelings of no one, so I stay quiet.",
+  "label": 0
+ },
+ {
+  "text": "I feel empty after finals.",
+  "label": 0
+ },
+ {
+  "text": "I am overwhelmed with assignments.",
+  "label": 0
+ },
+ {
+  "text": "I cannot stop thinking about my mistake at work.",
+  "label": 0
+ },
+ {
+  "text": "I want to live in a bigger city one day.",
+  "label": 0
+ }
+]
